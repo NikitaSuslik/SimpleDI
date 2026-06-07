@@ -1,0 +1,84 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Debug MeasureTarget",
+            "target": "MeasureTarget",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug MeasureTarget"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Release MeasureTarget",
+            "target": "MeasureTarget",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release MeasureTarget"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Debug MeasureGenerator",
+            "target": "MeasureGenerator",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug MeasureGenerator"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Release MeasureGenerator",
+            "target": "MeasureGenerator",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release MeasureGenerator"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Debug DITool",
+            "target": "DITool",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug DITool"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Release DITool",
+            "target": "DITool",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release DITool"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Debug DITestApp",
+            "target": "DITestApp",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug DITestApp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:SimpleDI}",
+            "name": "Release DITestApp",
+            "target": "DITestApp",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release DITestApp"
+        }
+    ]
+}
